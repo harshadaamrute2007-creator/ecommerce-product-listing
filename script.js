@@ -6,7 +6,7 @@ const products = [
         category: "electronics",
         price: 2499,
         description: "Premium sound with comfortable design.",
-        image: "https://fakestoreapi.com/img/61IBBVJvSDL._AC_SY879_.jpg"
+        image: "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=600"
     },
     {
         id: 2,
@@ -14,7 +14,7 @@ const products = [
         category: "electronics",
         price: 1999,
         description: "Track your fitness and daily activities.",
-        image: "https://fakestoreapi.com/img/71li-ujtlUL._AC_UX679_.jpg"
+        image: "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600"
     },
     {
         id: 3,
@@ -22,7 +22,7 @@ const products = [
         category: "fashion",
         price: 1799,
         description: "Stylish jacket for everyday wear.",
-        image: "https://fakestoreapi.com/img/71li-ujtlUL._AC_UX679_.jpg"
+        image: "https://images.unsplash.com/photo-1551028719-00167b16eac5?w=600"
     },
     {
         id: 4,
@@ -30,7 +30,7 @@ const products = [
         category: "fashion",
         price: 1499,
         description: "Elegant handbag for every occasion.",
-        image: "https://fakestoreapi.com/img/71z3kpMAYsL._AC_UY879_.jpg"
+        image: "https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=600"
     },
     {
         id: 5,
@@ -38,7 +38,7 @@ const products = [
         category: "accessories",
         price: 899,
         description: "Beautiful accessory for your style.",
-        image: "https://fakestoreapi.com/img/71YAIFU48IL._AC_UL640_QL65_ML3_.jpg"
+        image: "https://images.unsplash.com/photo-1611591437281-460bfbe1220a?w=600"
     },
     {
         id: 6,
@@ -46,7 +46,7 @@ const products = [
         category: "accessories",
         price: 1299,
         description: "Spacious backpack for daily use.",
-        image: "https://fakestoreapi.com/img/81fPKd-2AYL._AC_SL1500_.jpg"
+        image: "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=600"
     }
 ];
 
